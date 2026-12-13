@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel='stylesheet'
+        href='https://cdn-uicons.flaticon.com/4.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+    <script src="./script.js" defer></script>    
+    <title>Consultor de Cadastros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <p><i></i>Portal de cadastros</p>
+    </header>
+
+    <main>
+        <section id="title">
+            <p><i></i>BUSCA CADASTRAL</p>
+            <h1>Consulta de cadastro</h1>
+            <p>Encontre um cadastro e confira os dados em um só lugar.</p>
+        </section>
+
+        <search id="searchArea">
+            <section id="searchFilters">
+                <i></i>
+                <h2>Filtros de busca</h2>
+                <p>Preencha pelo menos um campo para buscar</p>
+            </section>
+            <form id="searchForm">
+                <fieldset>
+                    <legend>Dados para busca</legend>
+                    <label for="formSearchName">Nome completo</label>
+                    <input 
+                        type="text" 
+                        name="name" 
+                        id="formSearchName" 
+                        class="formSearchInput" 
+                        autocomplete="name"
+                        placeholder="Seu Nome Completo"
+                    >
+                    <i></i>
+
+                    <label for="formSearchDate">Data de nascimento</label>
+                    <input 
+                        type="date" 
+                        name="birth" 
+                        id="formSearchDate" 
+                        class="formSearchInput" 
+                        autocomplete="bday"
+                        placeholder="DD/MM/AAA"
+                    >
+                    <i></i>
+
+                    <label for="formSearchTel">Telefone</label>
+                    <input 
+                        type="tel" 
+                        name="telephone" 
+                        id="formSearchTel" 
+                        class="formSearchInput" 
+                        autocomplete="tel"
+                        placeholder="(00) 00000-0000"
+                    >
+                    <i></i>
+
+                    <label for="formSearchEmail">E-mail</label>
+                    <input 
+                        type="email" 
+                        name="email" 
+                        id="formSearchEmail" 
+                        class="formSearchInput" 
+                        autocomplete="email"
+                        placeholder="nome@exemplo.com"
+                    >
+                    <i></i>
+
+                    <label for="formSearchCpf">CPF</label>
+                    <input 
+                        type="text" 
+                        name="cpf" 
+                        id="formSearchCpf" 
+                        class="formSearchInput" 
+                        autocomplete="off"
+                        placeholder="000.000.000-00"
+                        inputmode="numeric"
+                        maxlength="14"
+                    >
+                    <i></i>
+                </fieldset>
+
+                <button type="reset" class="formSearchBtn"><i></i> Limpar</button>
+                <button type="submit" class="formSearchBtn"><i></i> Buscar cadastro</button>
+            </form>
+        </search>
+
+        <section id="searchResult">
+            <div id="searchResultHeader">
+                <i></i>
+                <h2>Resultado da consulta</h2>
+                <p>Dados do cadastro encontrado</p>
+            </div>
+
+            <article id="searchResultData">
+                <dl>
+                
+                <dt>Nome completo<i></i></dt>
+                <dd id="resultName"></dd>
+
+                
+                <dt>Data de nascimento<i></i></dt>
+                <dd id="resultBirth"></dd>
+
+                
+                <dt>Telefone<i></i></dt>
+                <dd id="resultTel"></dd>
+
+                
+                <dt>E-mail<i></i></dt>
+                <dd id="resultEmail"></dd>
+
+                
+                <dt>CPF<i></i></dt>
+                <dd id="resultCpf"></dd>
+                </dl>
+            </article>
+        </section>
+    </main>
+</body>
+
+</html>
